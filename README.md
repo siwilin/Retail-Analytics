@@ -102,4 +102,4 @@ For an **A/B experimentation platform**, keep the architecture and replace trans
 
 ## Status
 
-See [`NEXT.md`](NEXT.md) for the latest milestone status. Nothing is published or pushed to GitHub from this project.
+See [`NEXT.md`](NEXT.md) for the latest milestone status. The repository is published at <https://github.com/siwilin/Retail-Analytics> and the main branch is protected by the GitHub Actions test workflow.
