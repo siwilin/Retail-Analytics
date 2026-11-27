@@ -1,4 +1,0 @@
-name = "data-quality"
-purpose = "Review nulls, duplicates, types, dates, cancellations and cardinality."
-model = "GPT-6.2 Sol"
-permissions = "project-files; no credentials"

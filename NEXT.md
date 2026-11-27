@@ -55,3 +55,13 @@
 ## Model substitution
 
 The account did not expose GPT-6 Luna, GPT-6.2 Sol or GPT-6.2 Astra IDs. They were documented as project roles in `.codex/agents/`, while delegated exploration used the default available model.
+
+## Agent architecture audit checkpoint — 2026-11-27
+
+- Completed evidence-based audit in `docs/AGENT_AUDIT.md` and independent read-only architecture review.
+- Consolidated the active catalogue around `coordinator`, `prompt-reviewer`, `source-ingestion`, `data-modeling-metrics`, `quality-reproducibility`, `statistical-reviewer` and `delivery-review`; future risk and causal roles are documented in `docs/AGENT_ROLES.md` rather than activated.
+- Added shared hand-off requirements, explicit edit zones, stop/escalation rules and the two-subagent policy in `docs/AGENT_ROLES.md` and `AGENTS.md`.
+- Removed the known default database password from `scripts/bootstrap_db.py`; bootstrap now requires `DATABASE_URL` and `RETAIL_ANALYTICS_DB_PASSWORD`.
+- Real architecture test completed: two independent read-only subagents inspected the repository. Both returned file-referenced findings without editing files; their findings are recorded in `docs/AGENT_AUDIT.md`.
+- Verification after these changes: run `$env:PYTHONPATH = "src"`, `python scripts/verify.py`, `python -m pytest`, and `python -m compileall -q dashboard src scripts`. The current local database verification and tests should be rerun after the bootstrap change.
+- Next exact step: run the four commands above, then have `delivery-review` audit the public commit before any further scope change.

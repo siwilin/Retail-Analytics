@@ -44,6 +44,9 @@ streamlit run dashboard/app.py
 ```
 
 The first run downloads the original UCI ZIP and stores the Excel file only in `data/raw/`, which is excluded from Git. If bootstrap reports `fe_sendauth: no password supplied`, set the password configured for the local PostgreSQL administrator in `POSTGRES_ADMIN_URL`, or create the `retail_analytics` role and database manually and update `DATABASE_URL`.
+`RETAIL_ANALYTICS_DB_PASSWORD` is required when bootstrap creates the project role; the code has no default password. Routine pipeline connections use `DATABASE_URL`, while administrator access is only used by bootstrap.
+
+The reusable agent architecture is documented in [`docs/AGENT_ROLES.md`](docs/AGENT_ROLES.md), and the evidence-based configuration audit is in [`docs/AGENT_AUDIT.md`](docs/AGENT_AUDIT.md). The coordinator may activate at most two subagents at once; deterministic calculations remain in Python, SQL and PostgreSQL.
 
 ## Metrics and business decisions
 

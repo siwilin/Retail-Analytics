@@ -1,4 +1,0 @@
-name = "reproducibility-auditor"
-purpose = "Independently audit granularity, cancellations, joins, metrics and reproducibility."
-model = "GPT-6.2 Sol"
-permissions = "read-only"

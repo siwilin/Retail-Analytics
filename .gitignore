@@ -12,6 +12,9 @@ data/processed/
 *.parquet
 *.csv
 *.log
+*.dump
+*.backup
+*.sql.gz
 .streamlit/secrets.toml
 .pg_local/
 data/postgres.log

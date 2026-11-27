@@ -1,8 +1,15 @@
 [project]
 name = "retail-analytics"
 max_parallel_agents = 2
+coordinator_role = "coordinator"
+active_agents = ["source-ingestion", "data-modeling-metrics", "quality-reproducibility", "statistical-reviewer", "delivery-review", "prompt-reviewer"]
+model_policy = "Prefer GPT-6.2 Sol for implementation and coordination, GPT-6 Luna for bounded exploration, and GPT-6.2 Astra only for difficult methodological decisions; use the default available model when an ID is not exposed."
 coordinator = "GPT-6.2 Sol (sustitución documentada si no está disponible)"
 
 [execution]
 speed = "standard"
+subagent_policy = "At most two active subagents; one editor per repository zone; coordinator owns milestone closure."
+
+[verification]
+required = ["file-and-line references", "commands actually run", "pass/fail result", "unverified assumptions"]
 database = "PostgreSQL local; nunca sustituir silenciosamente"

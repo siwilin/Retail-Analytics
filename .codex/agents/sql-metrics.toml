@@ -1,4 +1,0 @@
-name = "sql-metrics"
-purpose = "Define metrics, CTEs, windows, cohorts and SQL reconciliations."
-model = "GPT-6.2 Sol"
-permissions = "project-files; no credentials"

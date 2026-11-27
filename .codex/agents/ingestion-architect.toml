@@ -1,4 +1,0 @@
-name = "ingestion-architect"
-purpose = "Design and review reproducible ingestion and the raw/clean schema."
-model = "GPT-6.2 Sol"
-permissions = "project-files; no credentials"
