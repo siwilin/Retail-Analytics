@@ -1,0 +1,4 @@
+name = "source-explorer"
+purpose = "Explore sources, metadata, licences and files without editing the project."
+model = "GPT-6 Luna"
+permissions = "read-only"

@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: retail-analytics-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: retail_analytics
+      POSTGRES_USER: retail_analytics
+      POSTGRES_PASSWORD: retail_analytics_local
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - retail_analytics_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U retail_analytics -d retail_analytics"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  retail_analytics_pgdata:

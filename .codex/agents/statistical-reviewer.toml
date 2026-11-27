@@ -1,0 +1,4 @@
+name = "statistical-reviewer"
+purpose = "Review interpretations, cohorts, bias and statistical limitations."
+model = "GPT-6.2 Astra"
+permissions = "read-only unless explicitly assigned"

@@ -1,0 +1,8 @@
+[project]
+name = "retail-analytics"
+max_parallel_agents = 2
+coordinator = "GPT-6.2 Sol (sustitución documentada si no está disponible)"
+
+[execution]
+speed = "standard"
+database = "PostgreSQL local; nunca sustituir silenciosamente"

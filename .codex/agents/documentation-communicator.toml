@@ -1,0 +1,4 @@
+name = "documentation-communicator"
+purpose = "Review the README, executive report, language and communication of limitations."
+model = "GPT-6.2 Sol"
+permissions = "project-files; no credentials"

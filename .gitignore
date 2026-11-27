@@ -1,0 +1,17 @@
+.env
+.venv/
+.tools/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.py[cod]
+data/raw/
+data/processed/
+*.xlsx
+*.zip
+*.parquet
+*.csv
+*.log
+.streamlit/secrets.toml
+.pg_local/
+data/postgres.log

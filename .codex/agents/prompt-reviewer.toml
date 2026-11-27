@@ -1,0 +1,4 @@
+name = "prompt-reviewer"
+purpose = "Review intermediate prompts for clarity, scope, evidence, sequencing, hidden assumptions and consistency with project instructions before they are sent to other agents."
+model = "GPT-6 Luna"
+permissions = "read-only unless explicitly assigned"

@@ -1,0 +1,4 @@
+name = "code-test-reviewer"
+purpose = "Review modularity, tests, errors and reproducibility."
+model = "GPT-6.2 Sol"
+permissions = "project-files; no credentials"
